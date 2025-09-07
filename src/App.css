@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: slakey-regular;
+  src: url("./fonts/Slackey-Regular.ttf");
+}
+
+@font-face {
+  font-family: funnel-sans;
+  src: url("./fonts/FunnelSans-VariableFont_wght.ttf");
+}
+
+@font-face {
+  font-family: cal-sans;
+  src: url("./fonts/CalSans-Regular.ttf");
+}
+
+@theme {
+  --font-slakey: slakey-regular, "sans-serif";
+  --font-funnel-sans: funnel-sans, "sans-serif";
+  --font-cal-sans: cal-sans, "sans-serif";
+}
+
+::-webkit-scrollbar {
+  width: 0.4em;
+  height: 0.4em;
+  background-color: #ffffff;
+}
+
+::-webkit-scrollbar-track {
+  background: #ffffff;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--color-blue-500);
+}
+
+*,
+*::before,
+*::after {
+  /* border: 0;
+  padding: 0; */
+  box-sizing: border-box;
+}

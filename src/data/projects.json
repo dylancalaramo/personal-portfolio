@@ -1,0 +1,22 @@
+{
+  "projectEntries": [
+    {
+      "thumbnail": "/thumbnails/wave.png",
+      "video": "/demoVideos/wave.mp4",
+      "projectName": "Wave - A Social Media for Minimalists",
+      "techstack": ["reactJs", "tailwind", "postgres", "supabase", "vercel"],
+      "primaryDescription": "A social media where you can post about anything or whatever you feel like, and create communities where you can connect to people with similar interests.",
+      "secondaryDescription": "Frontend created with ReactJS and styled with TailwindCSS. Uses Supabase for account authentication, blob storage, and PostgreSQL table management. Deployed via Vercel.",
+      "githubLink": "",
+      "demoLink": "https://wave-soc-med-git-main-dylan-calaramos-projects.vercel.app/"
+    },
+    {
+      "thumbnail": "/thumbnails/portfolio.png",
+      "video": "/demoVideos/portfolio.mp4",
+      "projectName": "This Personal Portfolio",
+      "techstack": ["reactJs", "tailwind", "css", "vercel"],
+      "primaryDescription": "This portfolio you're looking right now was designed by yours truly. Created with ReactJS and styled primarily with TailwindCSS & plain CSS. Deployed via Vercel.",
+      "githubLink": ""
+    }
+  ]
+}
